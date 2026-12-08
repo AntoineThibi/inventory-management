@@ -1,6 +1,8 @@
 import axios from 'axios'
 
-const API_BASE_URL = 'http://localhost:8001/api'
+// VITE_API_BASE_URL lets a second copy of the app (e.g. a git worktree) talk to its own
+// backend on another port; without it the default local API is used.
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8001/api'
 
 export const api = {
   async getInventory(filters = {}) {
@@ -35,6 +37,22 @@ export const api = {
 
   async getDemandForecasts() {
     const response = await axios.get(`${API_BASE_URL}/demand`)
+    return response.data
+  },
+
+  async getRestockCandidates() {
+    const response = await axios.get(`${API_BASE_URL}/restocking/candidates`)
+    return response.data
+  },
+
+  async getRestockOrders() {
+    const response = await axios.get(`${API_BASE_URL}/restocking/orders`)
+    return response.data
+  },
+
+  // orderData: { budget: number, items: [{ item_sku: string, quantity: number }] }
+  async createRestockOrder(orderData) {
+    const response = await axios.post(`${API_BASE_URL}/restocking/orders`, orderData)
     return response.data
   },
 

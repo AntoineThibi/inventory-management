@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '在庫補充',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +113,24 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submitted: {
+      title: '送信済み注文',
+      description: 'サプライヤーに発注した在庫補充注文です。上のフィルターの影響を受けません。',
+      loadError: '送信済み注文の読み込みに失敗しました',
+      empty: '送信済みの在庫補充注文はまだありません。',
+      goToRestocking: '在庫補充へ',
+      orderNumber: '注文番号',
+      submitted: '送信日',
+      items: '品目',
+      totalCost: '合計コスト',
+      leadTime: 'リードタイム',
+      expectedDelivery: '納品予定日',
+      status: 'ステータス',
+      statusSubmitted: '送信済み',
+      itemLine: '{quantity} @ {unitCost}',
+      leadTimeLine: 'リードタイム{days}日',
+      days: '{count}日'
+    },
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -126,6 +145,61 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '在庫補充',
+    description: '予算を設定し、需要予測に基づく優先順位付きの補充推奨を確認します',
+    loadError: '補充候補の読み込みに失敗しました',
+    budget: {
+      title: '補充予算',
+      label: '補充予算',
+      min: '最小',
+      max: '最大(すべての必要量をカバー)'
+    },
+    summary: {
+      budget: '予算',
+      orderTotal: '注文合計',
+      remaining: '残り予算',
+      itemsToRestock: '補充品目数',
+      leadTime: '想定リードタイム',
+      days: '{count}日',
+      expectedBy: '{date}までに到着予定'
+    },
+    table: {
+      title: '推奨一覧',
+      include: '含める',
+      includeItem: '{sku}を注文に含める',
+      priority: '優先度',
+      sku: 'SKU',
+      item: '品目',
+      trend: 'トレンド',
+      needed: '必要数量',
+      onHand: '在庫: {count}',
+      onOrder: '発注済み: {count}',
+      recommended: '推奨数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム(日)',
+      status: 'ステータス'
+    },
+    status: {
+      full: '全額充当',
+      partial: '一部充当',
+      unfunded: '予算超過',
+      excluded: '除外',
+      covered: '充足済み'
+    },
+    placeOrder: '注文する',
+    submitting: '送信中...',
+    submitError: '在庫補充注文の送信に失敗しました。もう一度お試しください。',
+    refreshError: '推奨内容を更新できませんでした。次の注文を行う前にページを再読み込みしてください。',
+    success: {
+      title: '在庫補充注文を送信しました',
+      detail: '注文{orderNumber}: 合計{total}、リードタイム{days}日。',
+      viewOrders: '注文で確認'
     }
   },
 
