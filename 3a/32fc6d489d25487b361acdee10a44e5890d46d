@@ -1,0 +1,72 @@
+.claude/skills/saas-redesign/scripts/audit-ui.mjs
+  s_7e6a6a902dc0a5::t_812fc1793a7b3c 48,54-59,61,73-75,92-93,95-103,126,137-155,157-162,164-165,167-176,178-194,196,198-206,209-231,233-257,259,261,266-267,271-275,281,287-291,478
+  s_7e6a6a902dc0a5::t_df94af2dc8342a 1-47,49-53,60,62-72,76-91,94,104-125,127-136,156,163,166,177,195,197,207-208,232,258,260,262-265,268-270,276-280,282-286,292-374,377-378,382-477,479
+  s_7e6a6a902dc0a5::t_e183a50e9d7874 375-376,379-381
+.claude/skills/saas-redesign/templates/base.css
+  s_7e6a6a902dc0a5::t_5b257e83b14c4f 48-50,253
+  s_7e6a6a902dc0a5::t_b690df8d1f58be 1-47,51-169,172-174,176-220,237-252,254-454
+  s_7e6a6a902dc0a5::t_54ece1342098aa 170-171,175,221-236
+.claude/skills/saas-redesign/references/qa-checklist.md
+  s_7e6a6a902dc0a5::t_5572a72a80b806 70-72
+  s_7e6a6a902dc0a5::t_4c2ede9dcd5132 84-85
+  s_7e6a6a902dc0a5::t_ca5daa243485df 1-69,73-83,86-103
+.claude/skills/saas-redesign/templates/AppShell.vue
+  s_7e6a6a902dc0a5::t_cf5dc12a3b8259 198,201
+  s_7e6a6a902dc0a5::t_e2608ef0ae7950 214-215,218-224
+  s_7e6a6a902dc0a5::t_eb7acc9a8da874 7-10
+  s_7e6a6a902dc0a5::t_f9645b4a2c27a6 13
+  s_7e6a6a902dc0a5::t_9c1ffee628251a 27-31
+  s_7e6a6a902dc0a5::t_4d1196b4fd0689 1-6,11-12,14-26,32-57,59-72,76-98,102-103,105-197,199-200,202-213,216-217,225-283
+  s_7e6a6a902dc0a5::t_c0c9eeb6cd2380 58
+  s_7e6a6a902dc0a5::t_9371e9bbbee578 73-75
+  s_7e6a6a902dc0a5::t_07ffcbcbc2c9af 99-101,104
+.claude/skills/saas-redesign/references/design-system.md
+  s_7e6a6a902dc0a5::t_2565c7f51a5fe6 1-137,142-235
+  s_7e6a6a902dc0a5::t_5572a72a80b806 138-141
+.claude/skills/saas-redesign/references/layout.md
+  s_7e6a6a902dc0a5::t_2890239e98cbff 1-205,208-211,213,216-222
+  s_7e6a6a902dc0a5::t_e9a3fd9cd4fd92 207
+  s_7e6a6a902dc0a5::t_5572a72a80b806 206,212,214-215
+.claude/skills/saas-redesign/SKILL.md
+  s_7e6a6a902dc0a5::t_7c9cc892cd8fb9 75-78
+  s_7e6a6a902dc0a5::t_b7fe180fba0a63 1-74,79-116,121-178
+  s_7e6a6a902dc0a5::t_479e72f9b94941 117-120
+.claude/skills/saas-redesign/templates/useSidebar.js
+  s_7e6a6a902dc0a5::t_0ae2d9d94dd59f 1-63
+.claude/skills/saas-redesign/templates/AppSidebar.vue
+  s_7e6a6a902dc0a5::t_97d4e5290dc920 1-5,9-13,15-27,38-57,63,71,73-75,77-78,90-99,101-124,126-140,142-286,288-400
+  s_7e6a6a902dc0a5::t_ec442d687683fc 58-62,64-70,72,76
+  s_7e6a6a902dc0a5::t_3a687f955522bd 125
+  s_7e6a6a902dc0a5::t_29bf1e3d45b7a0 28-37
+  s_7e6a6a902dc0a5::t_d4e28103b454fe 14
+  s_7e6a6a902dc0a5::t_a64724790c6207 79-89
+  s_7e6a6a902dc0a5::t_6ee5a56fbda2ce 6-8
+  s_7e6a6a902dc0a5::t_d9e02f5f1d67ee 100
+  s_7e6a6a902dc0a5::t_0c6ebf747c7d77 141
+  s_7e6a6a902dc0a5::t_fb7a845e1e4b85 287
+.claude/skills/saas-redesign/templates/tokens.css
+  s_7e6a6a902dc0a5::t_920c6651f8c660 15-16
+  s_7e6a6a902dc0a5::t_97f9f20836821f 64
+  s_7e6a6a902dc0a5::t_1349fe32d06dc3 76
+  s_7e6a6a902dc0a5::t_735eae2bc911d3 140-148,150-155
+  s_7e6a6a902dc0a5::t_f0207abd27849e 1-14,17-30,32-63,65-75,77-139,149,156-180
+  s_7e6a6a902dc0a5::t_a9168c4767e1cb 31
+.claude/skills/saas-redesign/templates/NavIcon.vue
+  s_7e6a6a902dc0a5::t_810e0d6929fe08 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3a32fc6d489d25487b361acdee10a44e5890d46d",
+  "prompts": {},
+  "sessions": {
+    "s_7e6a6a902dc0a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa9d651f-aa16-4a70-922f-8093b81dcaaa",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "AntoineThibi <antoinet@bam.tech>"
+    }
+  }
+}
