@@ -1,0 +1,62 @@
+client/src/utils/restock.js
+  s_0d4acb733374ad::t_77e13af3f74b96 1-77
+server/main.py
+  s_0d4acb733374ad::t_3c836e6d252c28 276-283,287-305,320-343,345-359
+  s_0d4acb733374ad::t_4b3098611c13e3 93-94
+  s_0d4acb733374ad::t_2f9ee24ac1f8a8 126-229
+  s_0d4acb733374ad::t_43a06a5facfeb1 1,5-6
+  s_0d4acb733374ad::t_f3a126ccd9aaa3 284-286
+  s_0d4acb733374ad::t_864aa9f1836e3f 306-319
+  s_0d4acb733374ad::t_8eb1bc96cd283a 344
+server/mock_data.py
+  s_0d4acb733374ad::t_84ca5cc27460eb 38-43
+client/src/views/Restocking.vue
+  s_0d4acb733374ad::t_52f05cec4ea0f7 306-315
+  s_0d4acb733374ad::t_cd5c72716f2641 214-218,220,222,240-244,248-256
+  s_0d4acb733374ad::t_cf728473f50b26 45
+  s_0d4acb733374ad::t_336cc6a646f0b6 115
+  s_0d4acb733374ad::t_bd1773c4d2e806 1-44,46-114,116-213,219,221,223-239,245-247,257-305,316-381
+client/src/main.js
+  s_0d4acb733374ad::t_b02fe106b0fcbf 8,19
+client/src/locales/ja.js
+  s_0d4acb733374ad::t_b02fe106b0fcbf 9,116-133,151-192,194-197,199-202
+  s_0d4acb733374ad::t_5dbc1119af10c8 193
+  s_0d4acb733374ad::t_c2fdd41bd2b595 198
+  s_0d4acb733374ad::t_1bb57e79701150 203-205
+tests/backend/test_restocking.py
+  s_0d4acb733374ad::t_75a9d778836c89 1-264,298-323
+  s_0d4acb733374ad::t_33febe1aceb6bf 265-297
+client/src/locales/en.js
+  s_0d4acb733374ad::t_57e4c984321cbc 193
+  s_0d4acb733374ad::t_8342b453c56554 198
+  s_0d4acb733374ad::t_b02fe106b0fcbf 9,116-133,151-192,194-197,199-202
+  s_0d4acb733374ad::t_ea4d03d2ce874f 203-205
+client/src/views/Orders.vue
+  s_0d4acb733374ad::t_74144fccc59320 141,155-175,226-228,235-238,249-252,292-299,310-319
+  s_0d4acb733374ad::t_6ac8bf34190d70 300-309
+  s_0d4acb733374ad::t_7c08e8189e8553 30-84
+  s_0d4acb733374ad::t_f1502b3152a677 320
+client/src/App.vue
+  s_0d4acb733374ad::t_b02fe106b0fcbf 25-27
+client/src/api.js
+  s_0d4acb733374ad::t_16ea8f8bf31452 3-5
+  s_0d4acb733374ad::t_6a4401680a436a 43-58
+server/data/demand_forecasts.json
+  s_0d4acb733374ad::t_bf1970e43e7567 9-11,20-22,31-33,42-44,53-55,64-66,75-77,86-88,97-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0f8b3bb8d5e2bb9c75562610c044df27880b7ab5",
+  "prompts": {},
+  "sessions": {
+    "s_0d4acb733374ad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "752232c8-b8a0-4917-b6fc-7446580afbb3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "AntoineThibi <antoinet@bam.tech>"
+    }
+  }
+}
