@@ -35,5 +35,11 @@ recent_transactions = load_json_file('transactions.json')
 # Load purchase orders
 purchase_orders = load_json_file('purchase_orders.json')
 
+# Restocking orders submitted from the Restocking tab. Unlike the datasets above this
+# starts empty and is never written back to disk: orders live in memory and are lost
+# when the server restarts. Mutate it in place (append/clear) so that every module
+# that imported this list keeps seeing the same object.
+restock_orders = []
+
 # All data is now loaded from JSON files in the data/ directory
 # This allows for easier maintenance and updates of the sample data

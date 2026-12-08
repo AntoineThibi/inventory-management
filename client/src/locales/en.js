@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,24 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submitted: {
+      title: 'Submitted Orders',
+      description: 'Restocking orders placed with suppliers. Not affected by the filters above.',
+      loadError: 'Failed to load submitted orders',
+      empty: 'No restocking orders submitted yet.',
+      goToRestocking: 'Go to Restocking',
+      orderNumber: 'Order Number',
+      submitted: 'Submitted',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      status: 'Status',
+      statusSubmitted: 'Submitted',
+      itemLine: '{quantity} @ {unitCost}',
+      leadTimeLine: '{days} days lead time',
+      days: '{count} days'
+    },
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -126,6 +145,61 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget and review prioritized restocking recommendations based on forecasted demand',
+    loadError: 'Failed to load restocking candidates',
+    budget: {
+      title: 'Restocking Budget',
+      label: 'Restocking budget',
+      min: 'Min',
+      max: 'Max (covers all needs)'
+    },
+    summary: {
+      budget: 'Budget',
+      orderTotal: 'Order Total',
+      remaining: 'Remaining Budget',
+      itemsToRestock: 'Items to Restock',
+      leadTime: 'Estimated Lead Time',
+      days: '{count} days',
+      expectedBy: 'Expected by {date}'
+    },
+    table: {
+      title: 'Recommendations',
+      include: 'Include',
+      includeItem: 'Include {sku} in order',
+      priority: 'Priority',
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      needed: 'Needed Qty',
+      onHand: 'On hand: {count}',
+      onOrder: 'On order: {count}',
+      recommended: 'Recommended Qty',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time (days)',
+      status: 'Status'
+    },
+    status: {
+      full: 'Fully funded',
+      partial: 'Partially funded',
+      unfunded: 'Over budget',
+      excluded: 'Excluded',
+      covered: 'Already covered'
+    },
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    submitError: 'Failed to place the restocking order. Please try again.',
+    refreshError: 'Could not refresh the recommendations. Reload the page before placing another order.',
+    success: {
+      title: 'Restocking order placed',
+      detail: 'Order {orderNumber}: {total} total, {days} days lead time.',
+      viewOrders: 'View in Orders'
     }
   },
 
