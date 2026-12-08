@@ -1,0 +1,180 @@
+/*
+ * Design tokens — single source of truth for the SaaS redesign.
+ *
+ * Copy to src/styles/tokens.css and import it FIRST in the app entry (main.js/ts):
+ *   import './styles/tokens.css'
+ *   import './styles/base.css'
+ *
+ * Rules:
+ * - Components reference tokens via var(--token). No raw hex/px literals for color,
+ *   spacing, radius, shadow or z-index outside this file.
+ * - To rebrand, change the --color-primary* group only. To switch the sidebar to a
+ *   light theme, swap the --sidebar-* group for the commented "light" block below.
+ * - Contrast: every *text* token passes WCAG AA (4.5:1) on --color-surface and --color-bg,
+ *   except --color-text-subtle (placeholders, disabled, decorative icons only).
+ *   On --color-surface-muted fills (table heads, hover rows) --color-text-muted drops to ~4.3:1:
+ *   use --color-neutral-text or darker there. Sidebar text tokens pass AA on --sidebar-bg.
+ */
+
+:root {
+  /* ---------- Color: neutrals (slate) ---------- */
+  --color-bg: #f8fafc;              /* app canvas behind content */
+  --color-surface: #ffffff;         /* cards, topbar, modals, inputs */
+  --color-surface-muted: #f1f5f9;   /* row hover, subtle fills, table header */
+  --color-surface-sunken: #f8fafc;  /* inset areas inside cards */
+  --color-border: #e2e8f0;          /* default 1px borders and dividers */
+  --color-border-strong: #cbd5e1;   /* hover borders, input borders */
+  --color-text: #0f172a;            /* headings, primary text */
+  --color-text-secondary: #334155;  /* body copy, table cells */
+  --color-text-muted: #64748b;      /* labels, captions, helper text */
+  --color-text-subtle: #94a3b8;     /* placeholders/disabled ONLY — fails AA for body text */
+  --color-overlay: rgba(15, 23, 42, 0.5); /* modal + mobile drawer backdrop */
+
+  /* ---------- Color: brand / accent ---------- */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-soft: #eff6ff;    /* active nav pill, selected rows, info fills */
+  --color-primary-contrast: #ffffff;/* text on --color-primary */
+
+  /* ---------- Color: status (fill / soft background / text on soft) ---------- */
+  --color-success: #059669;
+  --color-success-soft: #ecfdf5;
+  --color-success-text: #065f46;
+  --color-warning: #d97706;
+  --color-warning-soft: #fffbeb;
+  --color-warning-text: #92400e;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fef2f2;
+  --color-danger-text: #991b1b;
+  --color-info: #2563eb;
+  --color-info-soft: #eff6ff;
+  --color-info-text: #1e40af;
+  --color-neutral-soft: #f1f5f9;
+  --color-neutral-text: #475569;
+
+  /* ---------- Sidebar (dark slate — default) ---------- */
+  --sidebar-bg: #0f172a;
+  --sidebar-border: #1e293b;
+  --sidebar-text: #94a3b8;                       /* 6.9:1 on --sidebar-bg */
+  --sidebar-text-hover: #e2e8f0;
+  --sidebar-text-active: #ffffff;
+  --sidebar-item-hover-bg: rgba(148, 163, 184, 0.10);
+  --sidebar-item-active-bg: rgba(59, 130, 246, 0.16);
+  --sidebar-indicator: #3b82f6;                  /* 3px bar on the active item */
+  --sidebar-section-label: #7c8ba1;              /* 5.2:1 — dimmer than items, still AA at 12px */
+  --sidebar-brand-text: #ffffff;
+
+  /* Light sidebar alternative — replace the block above with this one:
+  --sidebar-bg: #ffffff;
+  --sidebar-border: #e2e8f0;
+  --sidebar-text: #475569;
+  --sidebar-text-hover: #0f172a;
+  --sidebar-text-active: #1d4ed8;
+  --sidebar-item-hover-bg: #f1f5f9;
+  --sidebar-item-active-bg: #eff6ff;
+  --sidebar-indicator: #2563eb;
+  --sidebar-section-label: #64748b;
+  --sidebar-brand-text: #0f172a;
+  */
+
+  /* ---------- Spacing: 4px grid ---------- */
+  --space-0: 0;
+  --space-px: 1px;
+  --space-0-5: 0.125rem; /* 2px — hairline gaps only (badge icon, focus offset) */
+  --space-1: 0.25rem;    /* 4px  */
+  --space-2: 0.5rem;     /* 8px  */
+  --space-3: 0.75rem;    /* 12px */
+  --space-4: 1rem;       /* 16px */
+  --space-5: 1.25rem;    /* 20px */
+  --space-6: 1.5rem;     /* 24px */
+  --space-8: 2rem;       /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+
+  /* ---------- Typography ---------- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;     /* 12px — badges, table headers, section labels */
+  --text-sm: 0.875rem;    /* 14px — default UI text, table cells, nav items */
+  --text-base: 1rem;      /* 16px — long-form copy */
+  --text-lg: 1.125rem;    /* 18px — card titles */
+  --text-xl: 1.25rem;     /* 20px — modal titles */
+  --text-2xl: 1.5rem;     /* 24px — page titles */
+  --text-3xl: 1.875rem;   /* 30px — KPI values */
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --tracking-tight: -0.02em;  /* headings and large numbers */
+  --tracking-wide: 0.04em;    /* uppercase micro-labels */
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 6px;       /* badges, small buttons, inputs */
+  --radius-md: 8px;       /* buttons, nav items, dropdowns */
+  --radius-lg: 12px;      /* cards, modals */
+  --radius-full: 9999px;  /* pills, avatars */
+
+  /* ---------- Elevation ---------- */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.16);
+  --shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.25);
+
+  /* ---------- Layout ---------- */
+  --sidebar-width: 248px;
+  --sidebar-width-collapsed: 72px;
+  --topbar-height: 64px;
+  --content-max-width: 1440px;
+  --content-padding-x: var(--space-8);
+  --content-padding-y: var(--space-6);
+
+  /* ---------- Z-index ladder ----------
+   * Page content    < 800   (keep every in-page z-index below the shell bars)
+   * Shell bars        800–960 (above all page content, so content scrolls underneath)
+   * Overlays        ≥ 1000  (existing app dropdowns/modals at 1000–2000 keep winning)
+   *
+   * A sticky bar with a z-index is its own stacking context: a popover INSIDE the topbar
+   * or subheader can never paint above that bar's own level, whatever z-index it sets.
+   * That is why the bars sit above all page content. Modals owned by a component that
+   * renders inside a bar must be teleported (<Teleport to="body">) or rendered outside
+   * the shell, or the drawer/sidebar can cover them. */
+  --z-raised: 1;
+  --z-sticky: 10;          /* in-content sticky: table heads, sticky columns */
+  --z-subheader: 800;      /* shell subheader (global filters) */
+  --z-sidebar: 900;        /* desktop sidebar */
+  --z-topbar: 900;         /* above subheader so its dropdowns overlay the filters */
+  --z-drawer-backdrop: 950; /* mobile only — covers the topbar */
+  --z-drawer: 960;         /* mobile only */
+  --z-dropdown: 1000;
+  --z-modal: 2000;
+  --z-toast: 3000;
+
+  /* ---------- Motion ---------- */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Tighter gutters on small screens; the shell switches to drawer mode at 1024px. */
+@media (max-width: 767px) {
+  :root {
+    --content-padding-x: var(--space-4);
+    --content-padding-y: var(--space-4);
+    --topbar-height: 56px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+  }
+}
